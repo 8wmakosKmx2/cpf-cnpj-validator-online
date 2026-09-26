@@ -1,0 +1,12 @@
+{
+  "name": "cpf-cnpj-validator-online",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Validate Brazilian CPF and CNPJ numbers with their two check digits, and format them for display.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
